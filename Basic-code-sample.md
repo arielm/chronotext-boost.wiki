@@ -1,17 +1,10 @@
-**Pre-requisites:**
-- OSX 10.10.3 (other versions may work.)
-- OSX:
-  - XCode 6.1.1 (other versions may work.)
-  - *Command Line Tools* for your OSX + XCode pair.
-- Emscripten:
-  - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html) (other versions may work.)
+**Starting point:**
+- [Building instructions](Building instructions)
 
 1) Download [hello_boost.cpp](https://gist.github.com/arielm/235df15019da46df5495)
 
-2) Define the `BOOST_PATH` variable, e.g.
-```
-export BOOST_PATH=~/Documents/chronotext-boost/boost_1_53_0
-```
+2) Define the `BOOST_PATH` variable, e.g.  
+`export BOOST_PATH=~/Documents/chronotext-boost/boost_1_53_0`
 
 **OSX**
 ```
