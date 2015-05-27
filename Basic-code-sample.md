@@ -4,7 +4,7 @@
 1) Download [hello_boost.cpp](https://gist.github.com/arielm/235df15019da46df5495)
 
 2) Define the `BOOST_PATH` variable, e.g.  
-`export BOOST_PATH=~/Documents/chronotext-boost/boost_1_53_0`
+`export BOOST_PATH=~/Documents/chronotext-boost/boost_1_55_0`
 
 **OSX**
 ```
