@@ -14,3 +14,10 @@
 - `./build-macosx.sh`  
 - `./build-ios.sh`  
 - `./build-android.sh`  
+
+**Notes:**
+- The following static libs are built by default:
+  - `system`
+  - `filesystem`
+  - `iostreams`
+- Be sure to use the *patched* `boost` folder when *including*.
