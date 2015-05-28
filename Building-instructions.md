@@ -15,8 +15,8 @@
   - [1.55](https://github.com/arielm/chronotext-boost/tree/1.55)
   - [1.58](https://github.com/arielm/chronotext-boost/tree/1.58)
 
-1) Download, unpack and patch boost:  
-`./init.sh`
+1) Download, unpack and patch Boost:  
+`./setup.sh`
 
 2) Build for the platform of your choice:  
 - `./build-macosx.sh`  
@@ -25,9 +25,9 @@
 - `./build-emscripten.sh`  
 
 **Notes:**
-- The following static libs are built by default (in the `boost\stage` folder):
+- The following static libs are built by default (in the `lib` folder):
   - `system`
   - `filesystem`
   - `iostreams`
-- Edit any of the `build-*.sh` files in order to add/remove libs, etc.
-- Be sure to use the *local* `boost` folder when *including* (because of the patches that may have been applied to headers...)
+- Edit any of the `build-*.sh` files in order to add/remove libs.
+- Be sure to use the `include` folder (because of the patches that may have been applied to headers.)
