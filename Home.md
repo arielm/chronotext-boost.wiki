@@ -7,7 +7,7 @@
 - [Cinder & the Boost Libraries](http://libcinder.org/docs/dev/_cinder_boost.html)
 - [MysticTreeGames / Boost-for-Android](https://github.com/MysticTreeGames/Boost-for-Android)
 - [Using Boost Build with Emscripten](http://border-town.com/blog.php?id=2013-08-11_23_45_43)
-- [Post on emscripten-discuss](https://groups.google.com/forum/#!topic/emscripten-discuss/7934m6EY3Bk)
+- [Initial post on emscripten-discuss](https://groups.google.com/forum/#!topic/emscripten-discuss/7934m6EY3Bk)
 
 **Notes**
 - The patches (currently applied to [1.53](https://github.com/arielm/chronotext-boost/tree/1.53) and [1.55](https://github.com/arielm/chronotext-boost/tree/1.55)) are from the [Boost-for-Android](https://github.com/MysticTreeGames/Boost-for-Android/tree/master/patches) repository.
