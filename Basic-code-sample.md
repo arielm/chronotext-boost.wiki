@@ -4,17 +4,17 @@
 1) Download [hello_boost.cpp](https://gist.github.com/arielm/235df15019da46df5495)
 
 2) Define the `BOOST_PATH` variable, e.g.  
-`export BOOST_PATH=~/Documents/chronotext-boost/boost`
+`export BOOST_PATH=~/Documents/chronotext-boost`
 
 **OSX**
 ```
-xcrun clang++ hello_boost.cpp -v -std=c++11 -stdlib=libc++ -I${BOOST_PATH} -L${BOOST_PATH}/stage/macosx/lib -lboost_system -lboost_filesystem -lboost_iostreams
+xcrun clang++ hello_boost.cpp -v -std=c++11 -stdlib=libc++ -I${BOOST_PATH}/include -L${BOOST_PATH}/lib/macosx -lboost_system -lboost_filesystem -lboost_iostreams
 ./a.out
 ```
 
 **Emscripten**
 ```
-emcc hello_boost.cpp -v -Wno-warn-absolute-paths -std=c++11 -I${BOOST_PATH} -L${BOOST_PATH}/stage/emscripten/lib -lboost_system -lboost_filesystem -lboost_iostreams
+emcc hello_boost.cpp -v -Wno-warn-absolute-paths -std=c++11 -I${BOOST_PATH}/include -L${BOOST_PATH}/lib/emscripten -lboost_system -lboost_filesystem -lboost_iostreams
 node a.out.js
 ```
 
