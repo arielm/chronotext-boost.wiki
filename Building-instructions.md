@@ -1,7 +1,7 @@
 **Pre-requisites:**
 - OSX 10.10.3 (other versions may work)
 - OSX and iOS:
-  - XCode 6.1.1 (other versions may work)
+  - XCode 6.3.1 (other versions may work)
   - *Command Line Tools* for your OSX + XCode pair.
 - Android:
   - [NDK r10e](https://developer.android.com/tools/sdk/ndk) (any version supporting GCC 4.9 should work)
