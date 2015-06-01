@@ -1,21 +1,25 @@
 **Pre-requisites:**
-- OSX 10.10.3 (other versions may work)
+- OSX 10.10.3 (other versions may work.)
+  - It should be relatively straightforward to adapt to Linux platforms...
 - OSX and iOS:
-  - XCode 6.3.1 (other versions may work)
+  - XCode 6.3.1 (other versions may work.)
   - *Command Line Tools* for your OSX + XCode pair.
 - Android:
-  - [NDK r10e](https://developer.android.com/tools/sdk/ndk) (any version supporting GCC 4.9 should work)
-  - [SDK Tools r24.2.0](http://developer.android.com/tools/sdk/tools-notes.html), with SDK Platform 16 (other versions may work)
+  - [NDK r10e](https://developer.android.com/tools/sdk/ndk) (any version supporting GCC 4.9 should work.)
+  - [SDK Tools r24.2.0](http://developer.android.com/tools/sdk/tools-notes.html), with SDK Platform 16 (other versions may work.)
+  - Define the `NDK_PATH` variable, e.g.  
+    `export NDK_PATH=~/android-ndk`
 - Emscripten:
-  - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html) (other versions may work)
-
+  - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html) (other versions may work.)
+  - Define the `EMSCRIPTEN_PATH` variable, e.g.  
+    `export NDK_PATH=~/emscripten`
 **Starting point**
 - Pick a branch:
   - [1.53](../tree/1.53)
   - [1.55](../tree/1.55)
   - [1.58](../tree/1.58)
 
-1) Download, unpack and patch Boost:  
+1) Download, unpack and patch (if necessary) Boost:  
 `./setup.sh`
 
 2) Build for the platform of your choice:  
@@ -30,4 +34,3 @@
   - `filesystem`
   - `iostreams`
 - Edit any of the `build-*.sh` files in order to add/remove libs.
-- Be sure to use the `include` folder (because of the patches that may have been applied to headers.)
