@@ -12,7 +12,8 @@
 - Emscripten:
   - [1.32](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html) (other versions may work.)
   - Define the `EMSCRIPTEN_PATH` variable, e.g.  
-    `export NDK_PATH=~/emscripten`
+    `export NDK_PATH=~/emscripten`  
+
 **Starting point**
 - Pick a branch:
   - [1.53](../tree/1.53)
