@@ -11,9 +11,9 @@
 
 **Starting point**
 - Pick a branch:
-  - [1.53](https://github.com/arielm/chronotext-boost/tree/1.53)
-  - [1.55](https://github.com/arielm/chronotext-boost/tree/1.55)
-  - [1.58](https://github.com/arielm/chronotext-boost/tree/1.58)
+  - [1.53](../tree/1.53)
+  - [1.55](../tree/1.55)
+  - [1.58](../tree/1.58)
 
 1) Download, unpack and patch Boost:  
 `./setup.sh`
