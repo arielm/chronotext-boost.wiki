@@ -1,21 +1,17 @@
+**Prerequisites:**
+- Emscripten: [`node`](https://nodejs.org) accessible from the command-line
+
 **Starting point:**
 - [Building instructions](Building instructions)
-
-1) Download [hello_boost.cpp](https://gist.github.com/arielm/235df15019da46df5495)
-
-2) Define the `BOOST_ROOT` variable, e.g.  
+- Define the `BOOST_ROOT` variable, e.g.  
 `export BOOST_ROOT=~/DEV/chronotext-boost`
 
-**OSX**
+Build and run [HelloBoost.cpp](../blob/master/samples/HelloBoost.cpp) on the relevant platforms:
 ```
-xcrun clang++ hello_boost.cpp -v -std=c++11 -stdlib=libc++ -I${BOOST_ROOT}/include -L${BOOST_ROOT}/lib/osx -lboost_system -lboost_filesystem -lboost_iostreams
-./a.out
-```
+cd samples
 
-**Emscripten**
-```
-emcc hello_boost.cpp -v -Wno-warn-absolute-paths -std=c++11 -I${BOOST_ROOT}/include -L${BOOST_ROOT}/lib/emscripten -lboost_system -lboost_filesystem -lboost_iostreams
-node a.out.js
+./run-osx.sh
+./run-emscripten.sh
 ```
 
 Expected output:
