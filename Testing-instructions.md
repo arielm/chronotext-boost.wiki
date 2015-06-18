@@ -27,7 +27,6 @@ $RUN_TEST -DPLATFORM=emscripten
 
 Expected output:
 ```
-Running main() from gtest_main.cc
 [==========] Running 4 tests from 1 test case.
 [----------] Global test environment set-up.
 [----------] 4 tests from TestBoost
