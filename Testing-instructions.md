@@ -8,7 +8,7 @@
   - [Building instructions](https://github.com/arielm/chronotext-boost/wiki/Building-instructions)
   - Define the `BOOST_ROOT` variable, e.g.  
     `export BOOST_ROOT=~/DEV/chronotext-boost`
-- GTest:
+- Google Test:
   - [Building instructions](https://github.com/arielm/chronotext-gtest/wiki/Building-instructions)
   - Define the `GTEST_ROOT` variable, e.g.  
     `export GTEST_ROOT=~/DEV/chronotext-gtest`
