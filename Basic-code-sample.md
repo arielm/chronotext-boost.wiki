@@ -1,8 +1,8 @@
-**Prerequisites:**
+**Prerequisites**
 - Emscripten: [`node`](https://nodejs.org) accessible from the command-line
 
-**Starting point:**
-- [Building instructions](Building instructions)
+**Starting point**
+- [Building instructions](https://github.com/arielm/chronotext-boost/wiki/Building-instructions)
 - Define the `BOOST_ROOT` variable, e.g.  
 `export BOOST_ROOT=~/DEV/chronotext-boost`
 
@@ -26,3 +26,8 @@ ABC | 12
 N5boost9iostreams18basic_array_sourceIcEE
 0x508a28, 0x508a38 | 16
 ```
+
+**Notes**
+- Check the [testing instructions](https://github.com/arielm/chronotext-boost/wiki/Testing-instructions) for a more advanced example:
+  - Based on CMake and GoogleTest.
+  - Running on Android and iOS devices.
