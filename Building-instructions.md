@@ -16,7 +16,7 @@
 - Emscripten: define the `EMSCRIPTEN_ROOT` variable, e.g.  
     `export EMSCRIPTEN_ROOT=~/DEV/emscripten`  
 
-1) Download and unpack Boost:  
+1) Download and unpack Boost 1.58:  
 ```
 cd chronotext-boost
 ./setup.sh
