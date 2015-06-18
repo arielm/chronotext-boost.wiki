@@ -5,7 +5,7 @@
 
 **Starting point:**
 - Boost:
-  - [Building instructions](Building instructions)
+  - [Building instructions](https://github.com/arielm/chronotext-boost/wiki/Building-instructions)
   - Define the `BOOST_ROOT` variable, e.g.  
     `export BOOST_ROOT=~/DEV/chronotext-boost`
 - GTest:
