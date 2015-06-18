@@ -1,7 +1,7 @@
 **Topics**
-- [Building instructions](Building-instructions)
-- [Testing instructions](Testing-instructions)
-- [Basic code sample](Basic-code-sample)
+- [Building instructions](https://github.com/arielm/chronotext-boost/wiki/Building-instructions)
+- [Testing instructions](https://github.com/arielm/chronotext-boost/wiki/Testing-instructions)
+- [Basic code sample](https://github.com/arielm/chronotext-boost/wiki/Basic-code-sample)
 
 **Reference**
 - [Boost: Getting Started on Unix Variants](http://www.boost.org/doc/libs/1_58_0/more/getting_started/unix-variants.html)
