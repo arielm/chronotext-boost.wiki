@@ -11,10 +11,6 @@
   - [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0) built [manually](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
 
 **Starting point**
-- Pick a branch:
-  - [1.53](../tree/1.53)
-  - [1.55](../tree/1.55)
-  - [1.58](../tree/1.58)
 - Android: define the `NDK_ROOT` variable, e.g.  
     `export NDK_ROOT=~/DEV/android-ndk`
 - Emscripten: define the `EMSCRIPTEN_ROOT` variable, e.g.  
