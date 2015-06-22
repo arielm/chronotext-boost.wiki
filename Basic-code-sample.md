@@ -3,8 +3,8 @@
 
 **Starting point**
 - [Building instructions](https://github.com/arielm/chronotext-boost/wiki/Building-instructions)
-- Define the `BOOST_ROOT` variable, e.g.  
-`export BOOST_ROOT=~/DEV/chronotext-boost`
+- Define the `BOOST_PATH` variable, e.g.  
+`export BOOST_PATH=~/DEV/chronotext-boost`
 
 Build and run [HelloBoost.cpp](../blob/master/samples/HelloBoost.cpp) on the relevant platforms:
 ```
