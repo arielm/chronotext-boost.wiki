@@ -6,14 +6,12 @@
 **Starting point:**
 - Boost:
   - [Building instructions](https://github.com/arielm/chronotext-boost/wiki/Building-instructions)
-  - Define the `BOOST_ROOT` variable, e.g.  
-    `export BOOST_ROOT=~/DEV/chronotext-boost`
+  - Define the `BOOST_PATH` variable, e.g.  
+    `export BOOST_PATH=~/DEV/chronotext-boost`
 - GoogleTest:
   - [Building instructions](https://github.com/arielm/chronotext-gtest/wiki/Building-instructions)
-  - Define the `GTEST_ROOT` variable, e.g.  
-    `export GTEST_ROOT=~/DEV/chronotext-gtest`
-- Emscripten:
-  - Apply this [tiny patch](https://github.com/arielm/chronotext-gtest/blob/master/patches/emscripten-1.32.0/patch.diff) to [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0)
+  - Define the `GTEST_PATH` variable, e.g.  
+    `export GTEST_PATH=~/DEV/chronotext-gtest`
 
 Build and run [TestBoost.cpp](../blob/master/test/TestBoost.cpp) on the relevant platforms:
 ```
@@ -47,6 +45,6 @@ Expected output:
 
 **Notes:**
 - A platform-agnostic [CMakeLists.txt](../blob/master/test/CMakeLists.txt) is used, together with [CTestConfig.cmake](../blob/master/test/CTestConfig.cmake)
-- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_ROOT/cmake/run.cmake -VV"`
+- `$RUN_TEST` is a shortcut to `"ctest -S $GTEST_PATH/cmake/run.cmake -VV"`
   - It invokes this [CTest script](https://github.com/arielm/chronotext-gtest/blob/master/cmake/run.cmake)
   - Pass `-V` instead of `-VV` in order to reduce verbosity
