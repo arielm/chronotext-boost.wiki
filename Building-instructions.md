@@ -11,10 +11,10 @@
   - [1.32.0](https://github.com/kripken/emscripten/tree/1.32.0) built [manually](https://kripken.github.io/emscripten-site/docs/building_from_source/building_emscripten_from_source_on_mac_os_x.html)  
 
 **Starting point**
-- Android: define the `NDK_ROOT` variable, e.g.  
-    `export NDK_ROOT=~/DEV/android-ndk`
-- Emscripten: define the `EMSCRIPTEN_ROOT` variable, e.g.  
-    `export EMSCRIPTEN_ROOT=~/DEV/emscripten`  
+- Android: define the `NDK_PATH` variable, e.g.  
+    `export NDK_PATH=~/DEV/android-ndk`
+- Emscripten: define the `EMSCRIPTEN_PATH` variable, e.g.  
+    `export EMSCRIPTEN_PATH=~/DEV/emscripten`  
 
 1) Download and unpack Boost 1.58:  
 ```
@@ -31,7 +31,7 @@ cd chronotext-boost
 ``` 
 
 **Notes:**
-- The following static libs are built by default (in the `lib/*` folder):
+- The following static libs are built by default (packaged by platform, in the `dist` folder):
   - `system`
   - `filesystem`
   - `iostreams`
