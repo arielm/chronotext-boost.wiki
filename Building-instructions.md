@@ -19,7 +19,7 @@
 1) Download and unpack Boost 1.58:  
 ```
 cd chronotext-boost
-./setup.sh
+source setup.sh
 ```
 
 2) Build for the relevant platforms:
