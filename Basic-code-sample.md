@@ -12,6 +12,7 @@ cd samples
 
 ./run-osx.sh
 ./run-emscripten.sh
+./run-mxe.sh
 ```
 
 Expected output:
