@@ -10,4 +10,4 @@
 - [Initial post on emscripten-discuss](https://groups.google.com/forum/#!topic/emscripten-discuss/7934m6EY3Bk)
 
 **Notes**
-- The patches (pre)applied to Boost 1.58 are from [Crystax](https://github.com/crystax/android-vendor-boost-1-58-0).
+- The patches (pre)applied to Boost [1.58](https://github.com/crystax/android-vendor-boost-1-58-0) and [1.62](https://github.com/crystax/android-vendor-boost-1-62-0) are from Crystax.
